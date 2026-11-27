@@ -8,7 +8,14 @@ def task(name):
     time.sleep(2)
     print(f"{name} ended")
 
+
+start = time.time()
+
+
 task("Task 1")
 task("Task 2")
 
+end = time.time()
 print("All task done!")
+
+print("Total time:", end - start, "seconds")
